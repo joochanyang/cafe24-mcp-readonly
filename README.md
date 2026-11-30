@@ -30,3 +30,11 @@ uv run python -m unittest -v
 ```
 
 The test starts an MCP client in-process and uses a mock Cafe24 API. It checks tool registration, GET-only requests, and response filtering.
+
+## 한국어 설치 안내
+
+카페24 개발자센터에서 앱을 등록한 뒤 조회에 필요한 권한만 요청하세요.
+상품 조회에는 `mall.read_product`, 주문 조회에는 `mall.read_order`가 필요합니다.
+쇼핑몰 ID와 발급받은 토큰을 각각 `CAFE24_MALL_ID`, `CAFE24_ACCESS_TOKEN`
+환경 변수로 설정하고, 같은 환경에서 위의 Claude Code 등록 명령을 실행하세요.
+주문 조회에는 시작일과 종료일을 `YYYY-MM-DD` 형식으로 지정합니다.
